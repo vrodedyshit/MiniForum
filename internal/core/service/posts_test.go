@@ -1,9 +1,10 @@
 package service
 
 import (
-	"1337bo4rd/internal/core/domain"
 	"testing"
 	"time"
+
+	"1337bo4rd/internal/core/domain"
 )
 
 // --- Mock Implementations ---
