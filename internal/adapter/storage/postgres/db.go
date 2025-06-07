@@ -24,7 +24,7 @@ func OpenDB(config *config.DB) (*sql.DB, error) {
 
 	// postgres://YourUserName:YourPassword@YourHostname:5432/YourDatabaseName
 	// postgres://username:password@host/dbname
-	var dsn = fmt.Sprintf("postgres://%s:%s@%s:%s/%s?sslmode=disable", userName, password, host, port, dbName)
+	dsn := fmt.Sprintf("postgres://%s:%s@%s:%s/%s?sslmode=disable", userName, password, host, port, dbName)
 
 	if postgresDB != nil {
 		return postgresDB, nil
@@ -57,7 +57,7 @@ func OpenDB(config *config.DB) (*sql.DB, error) {
 		}
 
 		// If any error occurs, log it and retry after a delay
-		//slog.Errorf("Failed to connect to PostgreSQL, retrying in %v... (attempt %d/%d)", retryInterval, i+1, maxRetries)
+		// slog.Errorf("Failed to connect to PostgreSQL, retrying in %v... (attempt %d/%d)", retryInterval, i+1, maxRetries)
 		time.Sleep(retryInterval)
 	}
 

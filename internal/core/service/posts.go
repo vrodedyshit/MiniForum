@@ -32,7 +32,6 @@ func (s *PostService) ListPosts() ([]domain.Post, error) {
 	}
 
 	return posts, nil
-
 }
 
 func (s *PostService) ListActive() ([]domain.Post, error) {

@@ -7,5 +7,4 @@ type CommentRepository interface {
 	CreateComment(comment *domain.Comment, userId string) error
 }
 
-type CommentService interface {
-}
+type CommentService interface{}

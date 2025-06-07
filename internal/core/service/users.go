@@ -30,7 +30,6 @@ func (s *UserService) FindOrCreate(id string) (*domain.User, bool, error) {
 		} else if ex != nil && ex.ExpiresAt.After(now) {
 			return ex, false, nil
 		}
-
 	}
 	name, avatarURL, err := s.avatar.Next()
 	if err != nil {
