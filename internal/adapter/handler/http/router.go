@@ -1,9 +1,10 @@
 package httpserver
 
 import (
+	"net/http"
+
 	"1337bo4rd/internal/adapter/storage/minio"
 	"1337bo4rd/internal/core/service"
-	"net/http"
 )
 
 func NewRouter(

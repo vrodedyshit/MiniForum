@@ -1,9 +1,6 @@
 package httpserver
 
 import (
-	"1337bo4rd/internal/adapter/storage/minio"
-	"1337bo4rd/internal/core/domain"
-	"1337bo4rd/internal/core/port"
 	"database/sql"
 	"errors"
 	"html/template"
@@ -11,6 +8,10 @@ import (
 	"net/http"
 	"strconv"
 	"strings"
+
+	"1337bo4rd/internal/adapter/storage/minio"
+	"1337bo4rd/internal/core/domain"
+	"1337bo4rd/internal/core/port"
 )
 
 type PostHandler struct {

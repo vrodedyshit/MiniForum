@@ -1,11 +1,12 @@
 package service
 
 import (
-	"1337bo4rd/internal/core/domain"
-	"1337bo4rd/internal/core/port"
 	"crypto/rand"
 	"encoding/hex"
 	"time"
+
+	"1337bo4rd/internal/core/domain"
+	"1337bo4rd/internal/core/port"
 )
 
 const SessionTTL = 7 * 24 * time.Hour

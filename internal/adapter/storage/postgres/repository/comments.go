@@ -1,8 +1,9 @@
 package repository
 
 import (
-	"1337bo4rd/internal/core/domain"
 	"database/sql"
+
+	"1337bo4rd/internal/core/domain"
 )
 
 type CommentRepository struct {

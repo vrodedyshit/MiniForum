@@ -1,6 +1,12 @@
 package cmd
 
 import (
+	"fmt"
+	"log"
+	"log/slog"
+	"net/http"
+	"os"
+
 	"1337bo4rd/internal/adapter/api"
 	"1337bo4rd/internal/adapter/config"
 	"1337bo4rd/internal/adapter/logger"
@@ -8,11 +14,6 @@ import (
 	"1337bo4rd/internal/adapter/storage/postgres"
 	"1337bo4rd/internal/adapter/storage/postgres/repository"
 	"1337bo4rd/internal/core/service"
-	"fmt"
-	"log"
-	"log/slog"
-	"net/http"
-	"os"
 
 	flag "1337bo4rd/internal/adapter/config"
 	httpserver "1337bo4rd/internal/adapter/handler/http"

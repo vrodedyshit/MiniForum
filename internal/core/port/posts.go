@@ -1,8 +1,9 @@
 package port
 
 import (
-	"1337bo4rd/internal/core/domain"
 	"time"
+
+	"1337bo4rd/internal/core/domain"
 )
 
 type PostRepository interface {

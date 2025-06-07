@@ -1,11 +1,12 @@
 package httpserver
 
 import (
-	"1337bo4rd/internal/core/domain"
-	"1337bo4rd/internal/core/port"
 	"html/template"
 	"net/http"
 	"strings"
+
+	"1337bo4rd/internal/core/domain"
+	"1337bo4rd/internal/core/port"
 )
 
 type UserHandler struct {

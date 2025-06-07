@@ -1,9 +1,10 @@
 package repository
 
 import (
-	"1337bo4rd/internal/core/domain"
 	"database/sql"
 	"errors"
+
+	"1337bo4rd/internal/core/domain"
 )
 
 type UserRepository struct {

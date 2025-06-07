@@ -1,9 +1,10 @@
 package logger
 
 import (
-	"1337bo4rd/internal/adapter/config"
 	"log/slog"
 	"os"
+
+	"1337bo4rd/internal/adapter/config"
 )
 
 var logger *slog.Logger

@@ -1,12 +1,13 @@
 package api
 
 import (
-	"1337bo4rd/internal/core/port"
 	"encoding/json"
 	"fmt"
 	"math/rand"
 	"net/http"
 	"time"
+
+	"1337bo4rd/internal/core/port"
 )
 
 type RickAndMortyClient struct{ total int }

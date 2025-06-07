@@ -1,12 +1,13 @@
 package service
 
 import (
-	"1337bo4rd/internal/core/domain"
-	"1337bo4rd/internal/core/port"
 	"database/sql"
 	"errors"
 	"strconv"
 	"time"
+
+	"1337bo4rd/internal/core/domain"
+	"1337bo4rd/internal/core/port"
 )
 
 type PostService struct {

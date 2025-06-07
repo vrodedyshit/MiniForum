@@ -1,12 +1,13 @@
 package postgres
 
 import (
-	"1337bo4rd/internal/adapter/config"
 	"context"
 	"database/sql"
 	"fmt"
 	"log/slog"
 	"time"
+
+	"1337bo4rd/internal/adapter/config"
 
 	_ "github.com/lib/pq"
 )

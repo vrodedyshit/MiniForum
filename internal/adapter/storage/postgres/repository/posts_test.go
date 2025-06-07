@@ -1,10 +1,11 @@
 package repository
 
 import (
-	"1337bo4rd/internal/core/domain"
 	"errors"
 	"testing"
 	"time"
+
+	"1337bo4rd/internal/core/domain"
 )
 
 // fakeRepo simulates PostRepository for testing without a database

@@ -1,13 +1,14 @@
 package minio
 
 import (
-	"1337bo4rd/internal/adapter/config"
 	"bytes"
 	"context"
 	"fmt"
 	"mime/multipart"
 	"net/http"
 	"time"
+
+	"1337bo4rd/internal/adapter/config"
 
 	"github.com/minio/minio-go/v7"
 	"github.com/minio/minio-go/v7/pkg/credentials"

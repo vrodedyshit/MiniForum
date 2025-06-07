@@ -1,9 +1,10 @@
 package repository
 
 import (
-	"1337bo4rd/internal/core/domain"
 	"testing"
 	"time"
+
+	"1337bo4rd/internal/core/domain"
 )
 
 // fakeUserRepo simulates the UserRepository behavior in-memory.

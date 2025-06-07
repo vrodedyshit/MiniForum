@@ -1,11 +1,12 @@
 package httpserver
 
 import (
-	"1337bo4rd/internal/core/domain"
-	"1337bo4rd/internal/core/service"
 	"context"
 	"log/slog"
 	"net/http"
+
+	"1337bo4rd/internal/core/domain"
+	"1337bo4rd/internal/core/service"
 )
 
 type ctxKey string

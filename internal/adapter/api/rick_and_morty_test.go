@@ -1,8 +1,9 @@
 package api
 
 import (
-	"1337bo4rd/internal/core/port"
 	"testing"
+
+	"1337bo4rd/internal/core/port"
 )
 
 func TestNewRickAndMortyImplementsAvatarProvider(t *testing.T) {
